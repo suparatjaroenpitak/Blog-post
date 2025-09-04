@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|d:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\baseproject\\steaming_music\\webapplication3\\webapplication3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\app_data\\posts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\app_data\\posts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\app_data\\posts.json||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\app_data\\posts.json||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\webapplication3\\views\\shared\\_bloglist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6519C20E-B1F2-44CF-807E-E8F54B4D7F10}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\views\\shared\\_bloglist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAWwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:25:57.299Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAAABwBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T12:27:37.637Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Web.config",
+              "RelativeDocumentMoniker": "WebApplication3\\Web.config",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Web.config",
+              "RelativeToolTip": "WebApplication3\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-28T13:30:01.201Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApplication3\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T14:28:40.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "WebApplication3\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T13:30:55.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Global.asax.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Global.asax.cs",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Global.asax.cs",
+              "RelativeToolTip": "WebApplication3\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T13:29:30.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "posts.json",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\App_Data\\posts.json",
+              "RelativeDocumentMoniker": "WebApplication3\\App_Data\\posts.json",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\App_Data\\posts.json",
+              "RelativeToolTip": "WebApplication3\\App_Data\\posts.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-28T12:40:54.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication3\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T12:53:13.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "posts.json",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\App_Data\\posts.json",
+              "RelativeDocumentMoniker": "WebApplication3\\App_Data\\posts.json",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\App_Data\\posts.json",
+              "RelativeToolTip": "WebApplication3\\App_Data\\posts.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-28T12:34:41.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_BlogList.cshtml",
+              "DocumentMoniker": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Views\\Shared\\_BlogList.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\Views\\Shared\\_BlogList.cshtml",
+              "ToolTip": "D:\\\u0E07\u0E32\u0E19\u0E40\u0E27\u0E05\u0E47\u0E1A\u0E44\u0E0B\u0E15\u0E4C \u0E40\u0E17\u0E05\u0E47\u0E21\u0E40\u0E1E\u0E25\u0E15\\BaseProject\\Steaming_music\\WebApplication3\\WebApplication3\\Views\\Shared\\_BlogList.cshtml",
+              "RelativeToolTip": "WebApplication3\\Views\\Shared\\_BlogList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T12:29:25.568Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

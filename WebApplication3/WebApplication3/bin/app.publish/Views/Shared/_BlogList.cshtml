@@ -1,0 +1,22 @@
+﻿
+@model List<Blog>
+
+@foreach (var blog in Model)
+{
+    <div class="col-md-6">
+        <div class="card blog-card">
+            <div class="card-body">
+                <h5 class="card-title" id="@blog.Title.Replace(" ", "-")">@blog.Title</h5>
+                <div class="card-text">
+                    @Html.Raw(blog.Content)
+                </div>
+                <div>
+                    @foreach (var tag in blog.Tags)
+                    {
+                        <span class="badge badge-secondary">@tag</span>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+}

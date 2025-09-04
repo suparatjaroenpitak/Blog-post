@@ -1,0 +1,603 @@
+﻿@model List<FacebookClone.Models.Post>
+@{
+    ViewBag.Title = "Facebook Clone";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css">
+    <style>
+        <style >
+        /* ... (โค้ด CSS ของคุณ) ... */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(45deg, #4267B2, #365899);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+            .header h1 {
+                margin: 0;
+                font-size: 28px;
+                font-weight: 300;
+            }
+
+        .post-form {
+            padding: 25px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+
+            .form-control:focus {
+                border-color: #4267B2;
+                outline: none;
+                box-shadow: 0 0 0 3px rgba(66, 103, 178, 0.1);
+            }
+
+        .btn {
+            background: linear-gradient(45deg, #4267B2, #365899);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+            .btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(66, 103, 178, 0.3);
+            }
+
+        .posts-container {
+            max-height: 600px;
+            overflow-y: auto;
+        }
+
+        .post {
+            padding: 20px;
+            border-bottom: 1px solid #e9ecef;
+            transition: background-color 0.3s ease;
+        }
+
+            .post:hover {
+                background-color: #f8f9fa;
+            }
+
+        .post-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 12px;
+        }
+
+        .post-info h4 {
+            margin: 0;
+            color: #333;
+            font-size: 16px;
+        }
+
+        .post-info small {
+            color: #666;
+            font-size: 12px;
+        }
+
+        .post-content {
+            margin: 15px 0;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .post-actions {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+            padding-top: 10px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .action-btn {
+            background: none;
+            border: none;
+            color: #666;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 8px 12px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+            .action-btn:hover {
+                background: #f0f2f5;
+                color: #4267B2;
+            }
+
+        .like-btn.liked {
+            color: #e91e63;
+        }
+
+        .comments {
+            margin-top: 15px;
+        }
+
+        .comment {
+            background: #f0f2f5;
+            border-radius: 15px;
+            padding: 10px 15px;
+            margin: 8px 0;
+        }
+
+            .comment strong {
+                color: #4267B2;
+                font-size: 13px;
+            }
+
+        .comment-form {
+            display: flex;
+            margin-top: 10px;
+            gap: 10px;
+        }
+
+        .comment-input {
+            flex: 1;
+            padding: 8px 15px;
+            border: 1px solid #e9ecef;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .comment-btn {
+            padding: 8px 15px;
+            font-size: 13px;
+            border-radius: 20px;
+        }
+
+        .delete-btn {
+            color: #dc3545;
+            margin-left: auto;
+        }
+
+            .delete-btn:hover {
+                background: #fff5f5;
+                color: #dc3545;
+            }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+
+        @@keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .post {
+            animation: fadeIn 0.3s ease;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+            .video-container iframe {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+            }
+
+        pre {
+            background-color: #f6f8fa;
+            border-radius: 8px;
+            padding: 15px;
+            overflow-x: auto;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+            line-height: 1.5;
+            border: 1px solid #e1e4e8;
+            position: relative;
+        }
+
+            pre code {
+                font-family: inherit;
+            }
+
+            pre.no-code-block {
+                background-color: transparent;
+                border: none;
+                padding: 0;
+                overflow-x: visible;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fab "></i> Bolg Clone</h1>
+        </div>
+
+        <div class="post-form">
+            <div class="form-group">
+                <input type="text" class="form-control" id="authorName" placeholder="ชื่อของคุณ" />
+            </div>
+            <div class="form-group">
+                <textarea class="form-control" id="postContent" rows="3" placeholder="คุณกำลังคิดอะไรอยู่?"></textarea>
+            </div>
+            <button type="button" class="btn" id="createPostBtn">
+                <i class="fas fa-paper-plane"></i> โพสต์
+            </button>
+        </div>
+
+        <div class="posts-container" id="postsContainer">
+            @if (Model != null && Model.Any())
+            {
+                foreach (var post in Model)
+                {
+                    <div class="post" data-post-id="@post.Id">
+                        <div class="post-header">
+                            <div class="avatar">@post.AuthorName.Substring(0, 1).ToUpper()</div>
+                            <div class="post-info">
+                                <h4>@post.AuthorName</h4>
+                                <small>@post.CreatedAt.ToString("dd/MM/yyyy HH:mm")</small>
+                            </div>
+                            <button class="action-btn delete-btn" data-post-id="@post.Id">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                        <div class="post-content">
+                            @Html.Raw(FacebookClone.Helpers.PostFormatter.FormatContent(post.Content))
+                        </div>
+                        <div class="post-actions">
+                            <button class="action-btn like-btn" data-post-id="@post.Id">
+                                <i class="fas fa-heart"></i>
+                                <span class="like-count">@post.LikeCount</span>
+                            </button>
+                            <button class="action-btn comment-toggle-btn" data-post-id="@post.Id">
+                                <i class="fas fa-comment"></i>
+                                ความคิดเห็น (@post.Comments.Count)
+                            </button>
+                        </div>
+                        <div class="comments" id="comments-@post.Id" style="display: none;">
+                            @foreach (var comment in post.Comments)
+                            {
+                                <div class="comment">
+                                    <strong>@comment.AuthorName:</strong> @comment.Content
+                                    <br><small style="color: #666;">@comment.CreatedAt.ToString("dd/MM/yyyy HH:mm")</small>
+                                </div>
+                            }
+                            <div class="comment-form">
+                                <input type="text" class="comment-input" placeholder="เขียนความคิดเห็น..." />
+                                <input type="text" class="comment-input" placeholder="ชื่อของคุณ" style="flex: 0.5;" />
+                                <button class="btn comment-btn" data-post-id="@post.Id">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="loading">
+                    <i class="fas fa-comments"></i>
+                    <p>ยังไม่มีโพสต์ เริ่มต้นการสนทนากันเถอะ!</p>
+                </div>
+            }
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            // โหลด Highlight.js เมื่อหน้าเว็บพร้อม
+            $('pre code').each(function(i, block) {
+                hljs.highlightElement(block);
+            });
+            // ใช้ Event Delegation
+            $(document).on('click', '.delete-btn', function() {
+                const postId = $(this).data('post-id');
+                deletePost(postId);
+            });
+            $(document).on('click', '.like-btn', function() {
+                const postId = $(this).data('post-id');
+                likePost(postId);
+            });
+            $(document).on('click', '.comment-toggle-btn', function() {
+                const postId = $(this).data('post-id');
+                toggleComments(postId);
+            });
+            $(document).on('click', '.comment-btn', function() {
+                const postId = $(this).data('post-id');
+                addComment(postId, this);
+            });
+            $('#createPostBtn').click(function() {
+                createPost();
+            });
+            $('#postContent').keypress(function(e) {
+                if (e.which == 13 && e.ctrlKey) {
+                    createPost();
+                }
+            });
+        });
+
+        function createPost() {
+            const content = $('#postContent').val();
+            const authorName = $('#authorName').val().trim();
+
+            if (!content || !authorName) {
+                alert('กรุณากรอกข้อมูลให้ครบถ้วน');
+                return;
+            }
+
+            $.ajax({
+                url: '@Url.Action("CreatePost", "Home")',
+                type: 'POST',
+                data: {
+                    content: content,
+                    authorName: authorName
+                },
+                success: function(response) {
+                    if (response.success) {
+                        $('#postContent').val('');
+                        addPostToDOM(response.post);
+                    } else {
+                        alert(response.message);
+                    }
+                },
+                error: function() {
+                    alert('เกิดข้อผิดพลาดในการโพสต์');
+                }
+            });
+        }
+
+        function addPostToDOM(post) {
+            const formattedContent = formatPostContent(post.content);
+            const postHtml = `
+                <div class="post" data-post-id="${post.id}">
+                    <div class="post-header">
+                        <div class="avatar">${post.authorName.charAt(0).toUpperCase()}</div>
+                        <div class="post-info">
+                            <h4>${post.authorName}</h4>
+                            <small>${post.createdAt}</small>
+                        </div>
+                        <button class="action-btn delete-btn" data-post-id="${post.id}">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                    <div class="post-content">${formattedContent}</div>
+                    <div class="post-actions">
+                        <button class="action-btn like-btn" data-post-id="${post.id}">
+                            <i class="fas fa-heart"></i>
+                            <span class="like-count">${post.likeCount}</span>
+                        </button>
+                        <button class="action-btn comment-toggle-btn" data-post-id="${post.id}">
+                            <i class="fas fa-comment"></i>
+                            ความคิดเห็น (0)
+                        </button>
+                    </div>
+                    <div class="comments" id="comments-${post.id}" style="display: none;">
+                        <div class="comment-form">
+                            <input type="text" class="comment-input" placeholder="เขียนความคิดเห็น..." />
+                            <input type="text" class="comment-input" placeholder="ชื่อของคุณ" style="flex: 0.5;" />
+                            <button class="btn comment-btn" data-post-id="${post.id}">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            if ($('#postsContainer .loading').length) {
+                $('#postsContainer').html(postHtml);
+            } else {
+                $('#postsContainer').prepend(postHtml);
+            }
+
+            $(`#postsContainer .post[data-post-id="${post.id}"] pre code`).each(function(i, block) {
+                hljs.highlightElement(block);
+            });
+        }
+
+        function formatPostContent(content) {
+            let formattedText = content;
+
+            const youtubeRegex = /(?:https?:\/\/)?(?:www\.)?(?:youtube\.com\/(?:[^\/\n\s]+\/\S+\/|(?:v|e(?:mbed)?)\/|\S*?[?&]v=)|youtu\.be\/)([a-zA-Z0-9_-]{11})/g;
+            formattedText = formattedText.replace(youtubeRegex, function(match, videoId) {
+                const embedUrl = `https://www.youtube.com/embed/${videoId}`;
+                return `<div class="video-container"><iframe src="${embedUrl}" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+            });
+
+            const codeRegex = /```([a-zA-Z0-9]*)\n([\s\S]*?)```/g;
+            formattedText = formattedText.replace(codeRegex, function(match, lang, codeContent) {
+                const language = lang ? `language-${lang}` : "";
+                const escapedCode = escapeHtml(codeContent);
+                return `<pre><code class="${language}">${escapedCode}</code></pre>`;
+            });
+
+            if (!/```/.test(content)) {
+                formattedText = `<pre class="no-code-block" style="white-space:pre-wrap;">${escapeHtml(content)}</pre>`;
+            } else {
+
+            }
+            return formattedText;
+        }
+
+        function escapeHtml(text) {
+            return text
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        function likePost(postId) {
+            $.ajax({
+                url: '@Url.Action("LikePost", "Home")',
+                type: 'POST',
+                data: { postId: postId },
+                success: function(response) {
+                    if (response.success) {
+                        const likeBtn = $(`.post[data-post-id="${postId}"] .like-btn`);
+                        likeBtn.find('.like-count').text(response.likeCount);
+                        likeBtn.addClass('liked');
+                    } else {
+                        alert(response.message);
+                    }
+                },
+                error: function() {
+                    alert('เกิดข้อผิดพลาดในการไลค์');
+                }
+            });
+        }
+
+        function toggleComments(postId) {
+            $(`#comments-${postId}`).slideToggle();
+        }
+
+        function addComment(postId, button) {
+            const commentForm = $(button).closest('.comment-form');
+            const content = commentForm.find('.comment-input').first().val().trim();
+            const authorName = commentForm.find('.comment-input').last().val().trim();
+
+            if (!content || !authorName) {
+                alert('กรุณากรอกข้อมูลให้ครบถ้วน');
+                return;
+            }
+
+            $.ajax({
+                url: '@Url.Action("AddComment", "Home")',
+                type: 'POST',
+                data: {
+                    postId: postId,
+                    content: content,
+                    authorName: authorName
+                },
+                success: function(response) {
+                    if (response.success) {
+                        const commentHtml = `
+                            <div class="comment">
+                                <strong>${response.comment.authorName}:</strong> ${response.comment.content}
+                                <br><small style="color: #666;">${response.comment.createdAt}</small>
+                            </div>
+                        `;
+                        commentForm.before(commentHtml);
+                        commentForm.find('.comment-input').val('');
+
+                        const commentBtn = $(`.post[data-post-id="${postId}"] .comment-toggle-btn`);
+                        const currentCount = parseInt(commentBtn.text().match(/\d+/)[0]);
+                        commentBtn.html(`<i class="fas fa-comment"></i> ความคิดเห็น (${currentCount + 1})`);
+                    } else {
+                        alert(response.message);
+                    }
+                },
+                error: function() {
+                    alert('เกิดข้อผิดพลาดในการเพิ่มความคิดเห็น');
+                }
+            });
+        }
+
+        function deletePost(postId) {
+            if (!confirm('คุณต้องการลบโพสต์นี้ใช่หรือไม่?')) {
+                return;
+            }
+
+            $.ajax({
+                url: '@Url.Action("DeletePost", "Home")',
+                type: 'POST',
+                data: { postId: postId },
+                success: function(response) {
+                    if (response.success) {
+                        $(`.post[data-post-id="${postId}"]`).slideUp(300, function() {
+                            $(this).remove();
+                            if ($('#postsContainer .post').length === 0) {
+                                $('#postsContainer').html(`
+                                    <div class="loading">
+                                        <i class="fas fa-comments"></i>
+                                        <p>ยังไม่มีโพสต์ เริ่มต้นการสนทนากันเถอะ!</p>
+                                    </div>
+                                `);
+                            }
+                        });
+                    } else {
+                        alert(response.message);
+                    }
+                },
+                error: function() {
+                    alert('เกิดข้อผิดพลาดในการลบโพสต์');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
